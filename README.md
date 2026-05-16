@@ -237,8 +237,10 @@ arabic portuguese dictionary · arabic english dictionary · Hans Wehr portuguê
 
 ---
 
-## Source
+## Source & Credits
 
-Based on **A Dictionary of Modern Written Arabic** by Hans Wehr (4th edition), the standard reference for Modern Standard Arabic (MSA).
+The source word list (TXT) was obtained from **[a3f/arabic-wordlists](https://github.com/a3f/arabic-wordlists)**, which contains digitized entries from the **Hans Wehr Arabic-English dictionary** corpus.
+
+The Portuguese translations (`content_pt`) were generated from the English definitions using **[LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)** with custom pre-processing to preserve Arabic script and transliteration headwords.
 
 ---
